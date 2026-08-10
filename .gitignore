@@ -1,0 +1,11 @@
+.DS_Store
+.lark-doc/
+
+**/target/
+**/build/
+
+**/.idea/
+**/.vscode/
+*.iml
+*.iws
+*.ipr

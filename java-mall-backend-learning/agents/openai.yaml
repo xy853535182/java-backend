@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java 商城后端学习"
+  short_description: "按可运行闭环指导 Java 商城后端学习并维护飞书手册"
+  default_prompt: "使用 $java-mall-backend-learning 读取飞书手册中的当前进度，并指导我完成下一个可运行的学习步骤。"
